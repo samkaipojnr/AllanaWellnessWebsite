@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace [DOMAIN] with the live domain before launch -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://[DOMAIN]/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://[DOMAIN]/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://[DOMAIN]/terms.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://[DOMAIN]/cookies.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://[DOMAIN]/refund-policy.html</loc><lastmod>2026-12-17</lastmod></url>
+</urlset>

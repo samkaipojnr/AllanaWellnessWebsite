@@ -1,0 +1,8 @@
+{
+  "name": "allana-wellness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site for Allana Wellness, women's wellness workshops in Auckland, New Zealand.",
+  "scripts": { "test": "playwright test", "shots": "node tools-shots.mjs" },
+  "devDependencies": { "@axe-core/playwright": "^4.14.1", "@playwright/test": "^1.65.2" }
+}
